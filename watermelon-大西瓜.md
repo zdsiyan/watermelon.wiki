@@ -1,0 +1,1 @@
+网上搜集整理, 准备编写一个基于Mongodb的基础框架. 采用springmvc, maven, json等技术.
